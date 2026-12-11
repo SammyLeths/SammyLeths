@@ -65,7 +65,7 @@
 </p>
 
 <!-- UI, Styling and Component Libraries -->
-<h3 align="left">UI, Styling & Component Libraries:</h3>
+<!-- <h3 align="left">UI, Styling & Component Libraries:</h3>
 <p align="left">
     <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
     <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
@@ -77,10 +77,10 @@
     <img src="https://img.shields.io/badge/Chakra_UI-319795?style=for-the-badge&logo=chakraui&logoColor=white" alt="Chakra UI" />
     <img src="https://img.shields.io/badge/Ant_Design-0170FE?style=for-the-badge&logo=antdesign&logoColor=white" alt="Ant Design" />
     <img src="https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white" alt="Storybook" />
-</p>
+</p> -->
 
 <!-- Backend Frameworks and APIs -->
-<h3 align="left">Backend Frameworks & API Development:</h3>
+<!-- <h3 align="left">Backend Frameworks & API Development:</h3>
 <p align="left">
     <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
     <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
@@ -95,10 +95,10 @@
     <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger / OpenAPI" />
     <img src="https://img.shields.io/badge/Scalar-5E43D8?style=for-the-badge&logo=scalar&logoColor=white" alt="Scalar API Reference" />
     <img src="https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="SignalR" />
-</p>
+</p> -->
 
 <!-- Databases and Data Storage -->
-<h3 align="left">Databases & Data Storage:</h3>
+<!-- <h3 align="left">Databases & Data Storage:</h3>
 <p align="left">
     <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
     <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
@@ -111,10 +111,10 @@
     <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
     <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver" />
     <img src="https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server Management Studio (SSMS)" />
-</p>
+</p> -->
 
 <!-- Cloud Platforms and Services -->
-<h3 align="left">Cloud Platforms & Services:</h3>
+<!-- <h3 align="left">Cloud Platforms & Services:</h3>
 <p align="left">
     <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
     <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
@@ -126,10 +126,10 @@
     <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon Web Services" />
     <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
     <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-</p>
+</p> -->
 
 <!-- DevOps, Infrastructure and CI/CD -->
-<h3 align="left">DevOps, Infrastructure & CI/CD:</h3>
+<!-- <h3 align="left">DevOps, Infrastructure & CI/CD:</h3>
 <p align="left">
     <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -141,10 +141,10 @@
     <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
     <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
     <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-</p>
+</p> -->
 
 <!-- Testing and Quality Assurance -->
-<h3 align="left">Testing & Quality Assurance:</h3>
+<!-- <h3 align="left">Testing & Quality Assurance:</h3>
 <p align="left">
     <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest" />
     <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
@@ -155,10 +155,10 @@
     <img src="https://img.shields.io/badge/Testing_Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="Testing Library" />
     <img src="https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="xUnit" />
     <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" alt="SonarQube" />
-</p>
+</p> -->
 
 <!-- Accessibility and Performance -->
-<h3 align="left">Accessibility, Performance & Web Standards:</h3>
+<!-- <h3 align="left">Accessibility, Performance & Web Standards:</h3>
 <p align="left">
     <img src="https://img.shields.io/badge/WCAG-005A9C?style=for-the-badge&logo=w3c&logoColor=white" alt="WCAG Accessibility" />
     <img src="https://img.shields.io/badge/WAI--ARIA-005A9C?style=for-the-badge&logo=w3c&logoColor=white" alt="WAI-ARIA" />
@@ -166,10 +166,10 @@
     <img src="https://img.shields.io/badge/Web_Vitals-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web Vitals" />
     <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
     <img src="https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black" alt="Prettier" />
-</p>
+</p> -->
 
 <!-- Design and Collaboration -->
-<h3 align="left">UI/UX Design & Collaboration:</h3>
+<!-- <h3 align="left">UI/UX Design & Collaboration:</h3>
 <p align="left">
     <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
     <img src="https://img.shields.io/badge/Adobe_XD-FF61F6?style=for-the-badge&logo=adobexd&logoColor=white" alt="Adobe XD" />
@@ -177,10 +177,10 @@
     <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
     <img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" alt="Confluence" />
     <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
-</p>
+</p> -->
 
 <!-- Authentication and Content Management -->
-<h3 align="left">Authentication & Content Management:</h3>
+<!-- <h3 align="left">Authentication & Content Management:</h3>
 <p align="left">
     <img src="https://img.shields.io/badge/Microsoft_Entra_External_ID-0078D4?style=for-the-badge&logo=microsoftentra&logoColor=white" alt="Microsoft Entra External ID" />
     <img src="https://img.shields.io/badge/Auth.js-000000?style=for-the-badge&logo=auth0&logoColor=white" alt="Auth.js" />
@@ -188,7 +188,7 @@
     <img src="https://img.shields.io/badge/Payload_CMS-000000?style=for-the-badge&logo=payloadcms&logoColor=white" alt="Payload CMS" />
     <img src="https://img.shields.io/badge/Strapi-4945FF?style=for-the-badge&logo=strapi&logoColor=white" alt="Strapi" />
     <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
-</p>
+</p> -->
 
 <!-- <h3 align="left">Main Tech Stack:</h3>
 
